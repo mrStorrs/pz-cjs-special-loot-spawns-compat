@@ -1,0 +1,6 @@
+name=CJS Special Loot Spawns Compat
+id=cjsSpecialLootSpawnsCompat
+description=Defines legacy SpecialLootSpawns OnCreate callbacks for B42 compatibility.
+poster=poster.png
+author=CJ Storrs
+versionMin=42.0.0
